@@ -139,6 +139,35 @@
         }
       }
 
+      @media (max-width: 767px) {
+        #intro-overlay {
+          flex-direction: column;
+          justify-content: center;
+          gap: 20px;
+          padding: 20px 0;
+        }
+
+        #intro-video {
+          width: 100%;
+          height: auto;
+          aspect-ratio: 16 / 9;
+          max-height: calc(100vh - 120px);
+          object-fit: contain;
+          background: #000000;
+        }
+
+        .intro-vignette {
+          display: none;
+        }
+
+        .intro-controls {
+          position: static;
+          justify-content: center;
+          flex-wrap: wrap;
+          padding: 0 16px;
+        }
+      }
+
       .intro-btn {
         display: inline-flex;
         align-items: center;
